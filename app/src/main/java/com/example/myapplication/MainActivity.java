@@ -18,8 +18,6 @@ import androidx.core.view.WindowInsetsCompat;
 
 public class MainActivity extends AppCompatActivity {
 
-    TextView tvNumTemp;
-    Button btnWeather;
     EditText etPhoneNumberMain;
     EditText etMsgBosyMain;
     Button btnSendSMSMain;
@@ -39,8 +37,6 @@ public class MainActivity extends AppCompatActivity {
     }
 
     private void connectComponents() {
-        tvNumTemp = findViewById(R.id.tvtepmain);
-        btnWeather = findViewById(R.id.btnWeather);
         etPhoneNumberMain = findViewById(R.id.etPhoneNumberMain);
         etMsgBosyMain = findViewById(R.id.etMsgBosyMain);
         btnSendSMSMain = findViewById(R.id.btnSendSMSMain);
@@ -76,11 +72,6 @@ public class MainActivity extends AppCompatActivity {
         } catch (Exception ex) {
             Toast.makeText(this, "SMS failed", Toast.LENGTH_SHORT).show();
         }
-    }
-
-    public void showWeather(View view) {
-        tvNumTemp.setText("30");
-
     }
 
 }
